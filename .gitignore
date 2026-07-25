@@ -1,0 +1,50 @@
+# Qt
+*.pro.user
+*.pro.user.*
+*.moc
+*.o
+*.obj
+*.su
+*.gch
+*.pch
+*.so
+*.so.*
+*.a
+*.la
+*.lai
+*.lo
+*.o.d
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+resource.cpp
+
+# Qt Creator
+.qmake.stash
+.qmake.cache
+
+# Build directories
+build/
+debug/
+release/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build output
+*.exe
+*.dll
+*.dylib
